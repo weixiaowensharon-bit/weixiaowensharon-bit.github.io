@@ -1,8 +1,8 @@
 # weixiaowensharon-bit.github.io
 Hi, I'm Sharon😊
-HRBP with 10 years expeirence
-AI Transformation · Talent Development
-Building zero-barrier,measurable,and repeatable AI capability programs that turn AI from a slogan into everyday practice across the organization.
+- HRBP with 10 years expeirence
+- AI Transformation · Talent Development
+- Building zero-barrier,measurable,and repeatable AI capability programs that turn AI from a slogan into everyday practice across the organization.
 
 ## 🧭 About me
 - 🔭 HRBP at AIC, working at the intersection of **business × technology × people** — focused on the organization's "AI capability layer"
